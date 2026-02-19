@@ -7,7 +7,43 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Holiday Countdown</h1>
+  <div class="app">
+    <h1>International Holiday Countdown</h1>
+
+    <div class="countries">
+      <button class="country-btn active" data-code="CZ">CZ</button>
+      <button class="country-btn" data-code="US">US</button>
+      <button class="country-btn" data-code="DE">DE</button>
+    </div>
+
+    <div class="panel">
+      <p class="label">Nejbližší svátek:</p>
+      <h2 id="holidayName">—</h2>
+      <p id="holidayDate">—</p>
+    </div>
+
+    <div class="countdown">
+      <div class="time-box">
+        <div id="days" class="num">0</div>
+        <div class="txt">Dny</div>
+      </div>
+      <div class="sep">:</div>
+      <div class="time-box">
+        <div id="hours" class="num">0</div>
+        <div class="txt">Hodiny</div>
+      </div>
+      <div class="sep">:</div>
+      <div class="time-box">
+        <div id="minutes" class="num">0</div>
+        <div class="txt">Minuty</div>
+      </div>
+      <div class="sep">:</div>
+      <div class="time-box">
+        <div id="seconds" class="num">0</div>
+        <div class="txt">Sekundy</div>
+      </div>
+    </div>
+  </div>
 
   <script type="module" src="js/main.js"></script>
 </body>
